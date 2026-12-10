@@ -1,9 +1,5 @@
 # GCN-LSTM for Energy Stock Price Prediction
 
-Honours course project, Vasavi College of Engineering (Autonomous), Dept. of IT, 2026-27.
-Authors: Nehadiya Saman (1602-23-737-027), Vaibhav Shahi (1602-23-737-060)
-Guide: Dr. B. Kezia Rani, Associate Professor
-
 Implementation and evaluation of the LSTMGC model of Amiri et al., IEEE Access, vol. 13, 2025
 (doi: 10.1109/ACCESS.2025.3536889): a DTW stock-similarity graph, a graph convolution layer,
 an LSTM and multi-head attention, predicting the next-day opening price of 46 energy stocks.
